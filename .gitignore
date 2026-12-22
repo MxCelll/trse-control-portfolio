@@ -12,6 +12,9 @@ dist/
 *.key
 *.pem
 secrets/
+secrets.h
+credentials.h
+SECRETS_H.txt
 
 # Logs & OS
 *.log
@@ -24,3 +27,10 @@ Thumbs.db
 *.raw
 *-backups/
 node_modules/
+
+# Node-RED credentials & runtime state
+flows_cred.json
+.config.nodes.json*
+.config.users.json*
+.config.runtime.json*
+.node-red/
