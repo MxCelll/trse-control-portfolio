@@ -19,6 +19,7 @@
 ## Minggu 1 — Hari 1 (24 Des 2026)
 - [x] Blok 1 — **MathWorks Control Design Onramp with Simulink**: selesai 100% pukul 11:03 WIB; sertifikat PDF tersimpan di `credentials/evidence/mathworks-control-design-onramp_2026-12-24.pdf` (commit `e7492f9`). Catatan koreksi konsep PID (Plant vs Controller, Setpoint vs Control Signal, loop feedback, P/I/D, metrik respons) tersimpan di `Minggu1/Day1-notes.md`.
 - [x] Blok 2 — **P1 fondasi (Wokwi ESP32 + DHT22 → MQTT)**:
+- Saat Blok 2 sempat muncul `rc=-2` (MQTT_CONNECT_FAILED); gejala hilang setelah perubahan Client ID unik (`ESP.getEfuseMac()` + `millis()`), `WiFi.setSleep(false)`, `setSocketTimeout(10)`, dan reconnect MQTTX. Akar penyebab pasti belum terisolasi.
   - Wiring: VCC→3V3, GND→GND, SDA→GPIO15.
   - Library: `PubSubClient`, `DHT sensor library for ESPx` (`DHTesp.h`).
   - Broker uji: `broker.emqx.io:1883` (publik, data dummy).
